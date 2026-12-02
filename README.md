@@ -12,7 +12,7 @@ My academic work focuses on machine learning applications for network security, 
 - B.Sc. in Computer Engineering (2023–Present)
 - Current GPA: 17.29/20
 - Expected Graduation: 2027
-- TOEFL IBT : 4.5/6(2026) or 90/120 
+- TOEFL iBT: 4.5/6 (90/120, 2026)
 
 ## Featured Research Project
 
