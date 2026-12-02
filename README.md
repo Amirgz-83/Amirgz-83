@@ -24,6 +24,16 @@ My academic work focuses on machine learning applications for network security, 
 
 An academic research project investigating the predictive performance, computational efficiency, robustness, explainability, and generalization of machine learning models for network intrusion detection.
 
+
+#### My Contributions
+
+- Developed the independent C++17 Logistic Regression implementation.
+- Implemented matrix operations and binary dataset handling.
+- Conducted cross-language numerical verification.
+- Contributed to computational performance and memory benchmarking.
+- Worked on model serialization, automated testing, and build configuration.
+
+
 #### Research Highlights
 
 - Logistic Regression implementations in Python and C++17.
