@@ -18,9 +18,6 @@ My work focuses on applying computational methods to network security problems a
 ### Machine-Learning-Based Network Attack Detection
 
 
-## Featured Research Project
-
-### ML-Based Network Attack Detection
 
 **Collaborative Academic Research Project**
 
@@ -41,6 +38,10 @@ and experimental performance evaluation.
 - Research Poster
 
 #### Project Links
+
+- [Source Code and Technical Documentation](SHARED_GITHUB_URL)
+- [Research Reports and Poster](AMIRHOSSEIN_PROJECT_FOLDER_URL)
+
 
 - [Source Code and Technical Documentation](SHARED_GITHUB_URL)
 - [Research Reports and Poster](AMIRHOSSEIN_PROJECT_FOLDER_URL)
