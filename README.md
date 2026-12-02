@@ -1,50 +1,60 @@
+
 # Amirhossein Goudarzi
 
 **Computer Engineering Undergraduate | Machine Learning & Cybersecurity**
 
-I am a B.Sc. student in Computer Engineering at Islamic Azad University, Science and Research Branch, Tehran, Iran, with academic interests in machine learning, cybersecurity, computer networks, and software engineering.
+I am a B.Sc. student in Computer Engineering at Islamic Azad University, Science and Research Branch, Tehran, Iran, with academic interests in applied machine learning, cybersecurity, computer networks, and software engineering.
 
-My work focuses on applying computational methods to network security problems and developing structured, security-aware engineering solutions.
+My academic work focuses on machine learning applications for network security, experimental evaluation, and security-aware system design.
 
 ## Academic Background
 
 - B.Sc. in Computer Engineering (2023–Present)
 - Current GPA: 17.29/20
-- Expected graduation: 2027
-- IELTS Academic: Overall Band 7.0 (Expired) / TOEFL IBT (4.5 out of 6 or 90 out of 120)
+- Expected Graduation: 2027
+- TOEFL IBT : 4.5 or 90 
 
-## Featured Projects
+## Featured Research Project
 
-### Machine-Learning-Based Network Attack Detection
+### ML-Based Network Attack Detection
 
-
-
-**Collaborative Academic Research Project**
+**Completed Collaborative Academic Research Project**
 
 **Authors:** Parnia Sarparastpour and Amirhossein Goudarzi
 
-**Technologies:** Python, C++, Machine Learning, Logistic Regression
+An academic research project investigating the predictive performance, computational efficiency, robustness, explainability, and generalization of machine learning models for network intrusion detection.
 
-A collaborative academic research project focused on
-machine learning-based network attack detection,
-comparative implementation using Python and C++,
-and experimental performance evaluation.
+#### Research Highlights
 
-#### Research Documentation
+- Logistic Regression implementations in Python and C++17.
+- Controlled cross-language performance benchmarking.
+- Evaluation of eight model implementations and variants.
+- Random Forest and XGBoost experiments.
+- Data preprocessing and leakage-aware evaluation.
+- SHAP and permutation-based model explainability.
+- Feature reduction and numerical robustness analysis.
+- Independent evaluation on previously unseen attack types.
+- Automated Python and C++ testing.
+
+#### Research Findings
+
+The controlled Python and C++ comparisons produced identical binary predictions, while the C++ implementation used approximately 11.5% less peak memory.
+
+The research also demonstrated that strong internal classification performance does not necessarily translate into reliable generalization to unseen attack types.
+
+#### Project Resources
+
+- [GitHub — Source Code and Technical Documentation](https://github.com/ParniyaSarparastpour/ml-network-intrusion-detection)
+- [Google Drive — Research Reports and Poster](https://drive.google.com/drive/folders/1YDfkr43sYgX4LTNmi909JguqkEnS309J)
+
+The research portfolio includes:
 
 - Personal Research Summary
 - Technical Research Report
 - Experimental Results
 - Research Poster
 
-#### Project Links
-
-- [Source Code and Technical Documentation](https://github.com/ParniyaSarparastpour/ml-network-intrusion-detection.git)
-- [Research Reports and Poster](https://drive.google.com/drive/folders/1YDfkr43sYgX4LTNmi909JguqkEnS309J?usp=sharing)
-
-
-- [Source Code and Project Documentation](SHARED_REPOSITORY_URL)
-- [Academic Portfolio](https://drive.google.com/drive/folders/1TVQPGc762U7eifwYbsXaxr45KKrOTgXE)
+## Other Academic Projects
 
 ### Privacy-Focused Banking System
 
@@ -58,7 +68,7 @@ An academic software engineering project focused on requirements analysis, priva
 
 ### Academic Research Reports
 
-Independent technical reports exploring:
+Independent student technical reports exploring:
 
 - Compiler intermediate representations and code generation
 - Database engine architectures
@@ -69,10 +79,10 @@ Independent technical reports exploring:
 | Area | Technologies and Concepts |
 |---|---|
 | Programming | Python, C++ |
-| Machine Learning | Applied ML, model evaluation |
-| Cybersecurity | Network security, intrusion detection, RBAC |
-| Software Engineering | Requirements analysis, SRS, UML |
-| Networking | Computer networks, Cisco Packet Tracer |
+| Machine Learning | Logistic Regression, Random Forest, XGBoost, Model Evaluation |
+| Cybersecurity | Network Security, Intrusion Detection, RBAC |
+| Software Engineering | Requirements Analysis, SRS, UML |
+| Networking | Computer Networks, Cisco Packet Tracer |
 | Databases | SQLite |
 | Web Development | HTML, CSS, JavaScript, Bootstrap |
 
@@ -81,12 +91,12 @@ Independent technical reports exploring:
 - Applied Machine Learning
 - AI for Cybersecurity
 - Network Intrusion Detection
+- Model Explainability and Generalization
 - Privacy and Secure System Design
-- Software Engineering
 
 ## Portfolio & Contact
 
 - [Academic and Professional Portfolio](https://drive.google.com/drive/folders/1TVQPGc762U7eifwYbsXaxr45KKrOTgXE)
 - Email: amirhosseingz83@gmail.com
 
-I am interested in pursuing graduate studies in Computer Engineering and related fields, with a particular focus on machine learning and cybersecurity.
+I am interested in pursuing graduate studies in Computer Engineering and related fields, with a particular focus on applied machine learning and cybersecurity.
