@@ -11,7 +11,7 @@ My work focuses on applying computational methods to network security problems a
 - B.Sc. in Computer Engineering (2023–Present)
 - Current GPA: 17.29/20
 - Expected graduation: 2027
-- IELTS Academic: Overall Band 8.0
+- IELTS Academic: Overall Band 7.0 (Expired) / TOEFL IBT (4.5 out of 6 or 90 out of 120)
 
 ## Featured Projects
 
