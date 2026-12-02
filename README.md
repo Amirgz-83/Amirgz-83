@@ -1,1 +1,72 @@
-# Amirhossein-Goudarzi
+# Amirhossein Goudarzi
+
+**Computer Engineering Undergraduate | Machine Learning & Cybersecurity**
+
+I am a B.Sc. student in Computer Engineering at Islamic Azad University, Science and Research Branch, Tehran, Iran, with academic interests in machine learning, cybersecurity, computer networks, and software engineering.
+
+My work focuses on applying computational methods to network security problems and developing structured, security-aware engineering solutions.
+
+## Academic Background
+
+- B.Sc. in Computer Engineering (2023–Present)
+- Current GPA: 17.29/20
+- Expected graduation: 2027
+- IELTS Academic: Overall Band 8.0
+
+## Featured Projects
+
+### Machine-Learning-Based Network Attack Detection
+
+**Collaborative Academic Project — Python & C++**
+
+A collaborative machine learning project developed with Parnia Sarparastpour, focused on network attack detection and comparative implementation and performance analysis using Python and C++.
+
+The project combines machine learning, network security, experimental evaluation, and software implementation.
+
+- [Source Code and Project Documentation](SHARED_REPOSITORY_URL)
+- [Academic Portfolio](https://drive.google.com/drive/folders/1TVQPGc762U7eifwYbsXaxr45KKrOTgXE)
+
+### Privacy-Focused Banking System
+
+An academic software engineering project focused on requirements analysis, privacy-aware system design, and security modeling.
+
+- Software Requirements Specification (SRS)
+- Functional and non-functional requirements
+- UML-based system modeling
+- Role-Based Access Control (RBAC)
+- Multi-factor authentication and privacy requirements
+
+### Academic Research Reports
+
+Independent technical reports exploring:
+
+- Compiler intermediate representations and code generation
+- Database engine architectures
+- Web3 and blockchain technologies
+
+## Technical Skills
+
+| Area | Technologies and Concepts |
+|---|---|
+| Programming | Python, C++ |
+| Machine Learning | Applied ML, model evaluation |
+| Cybersecurity | Network security, intrusion detection, RBAC |
+| Software Engineering | Requirements analysis, SRS, UML |
+| Networking | Computer networks, Cisco Packet Tracer |
+| Databases | SQLite |
+| Web Development | HTML, CSS, JavaScript, Bootstrap |
+
+## Academic Interests
+
+- Applied Machine Learning
+- AI for Cybersecurity
+- Network Intrusion Detection
+- Privacy and Secure System Design
+- Software Engineering
+
+## Portfolio & Contact
+
+- [Academic and Professional Portfolio](https://drive.google.com/drive/folders/1TVQPGc762U7eifwYbsXaxr45KKrOTgXE)
+- Email: amirhosseingz83@gmail.com
+
+I am interested in pursuing graduate studies in Computer Engineering and related fields, with a particular focus on machine learning and cybersecurity.
