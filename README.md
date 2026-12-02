@@ -17,11 +17,34 @@ My work focuses on applying computational methods to network security problems a
 
 ### Machine-Learning-Based Network Attack Detection
 
-**Collaborative Academic Project — Python & C++**
 
-A collaborative machine learning project developed with Parnia Sarparastpour, focused on network attack detection and comparative implementation and performance analysis using Python and C++.
+## Featured Research Project
 
-The project combines machine learning, network security, experimental evaluation, and software implementation.
+### ML-Based Network Attack Detection
+
+**Collaborative Academic Research Project**
+
+**Authors:** Parnia Sarparastpour and Amirhossein Goudarzi
+
+**Technologies:** Python, C++, Machine Learning, Logistic Regression
+
+A collaborative academic research project focused on
+machine learning-based network attack detection,
+comparative implementation using Python and C++,
+and experimental performance evaluation.
+
+#### Research Documentation
+
+- Personal Research Summary
+- Technical Research Report
+- Experimental Results
+- Research Poster
+
+#### Project Links
+
+- [Source Code and Technical Documentation](SHARED_GITHUB_URL)
+- [Research Reports and Poster](AMIRHOSSEIN_PROJECT_FOLDER_URL)
+
 
 - [Source Code and Project Documentation](SHARED_REPOSITORY_URL)
 - [Academic Portfolio](https://drive.google.com/drive/folders/1TVQPGc762U7eifwYbsXaxr45KKrOTgXE)
