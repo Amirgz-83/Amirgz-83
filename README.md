@@ -39,8 +39,8 @@ and experimental performance evaluation.
 
 #### Project Links
 
-- [Source Code and Technical Documentation]([SHARED_GITHUB_URL](https://github.com/ParniyaSarparastpour/ml-network-intrusion-detection.git))
-- [Research Reports and Poster]([AMIRHOSSEIN_PROJECT_FOLDER_URL](https://drive.google.com/drive/folders/1YDfkr43sYgX4LTNmi909JguqkEnS309J?usp=sharing))
+- [Source Code and Technical Documentation](https://github.com/ParniyaSarparastpour/ml-network-intrusion-detection.git)
+- [Research Reports and Poster](https://drive.google.com/drive/folders/1YDfkr43sYgX4LTNmi909JguqkEnS309J?usp=sharing)
 
 
 - [Source Code and Project Documentation](SHARED_REPOSITORY_URL)
