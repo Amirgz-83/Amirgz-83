@@ -55,7 +55,7 @@ The research also demonstrated that strong internal classification performance d
 #### Project Resources
 
 - [GitHub — Source Code and Technical Documentation](https://github.com/ParniyaSarparastpour/ml-network-intrusion-detection)
--[Research Portfolio:] [Research Reports and Poster](https://drive.google.com/drive/folders/1YDfkr43sYgX4LTNmi909JguqkEnS309J)
+- [Research Reports and Poster](https://drive.google.com/drive/folders/1YDfkr43sYgX4LTNmi909JguqkEnS309J)
 
 The research portfolio includes:
 
