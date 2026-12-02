@@ -12,7 +12,7 @@ My academic work focuses on machine learning applications for network security, 
 - B.Sc. in Computer Engineering (2023–Present)
 - Current GPA: 17.29/20
 - Expected Graduation: 2027
-- TOEFL IBT : 4.5 or 90 
+- TOEFL IBT : 4.5/6(2026) or 90/120 
 
 ## Featured Research Project
 
@@ -55,8 +55,7 @@ The research also demonstrated that strong internal classification performance d
 #### Project Resources
 
 - [GitHub — Source Code and Technical Documentation](https://github.com/ParniyaSarparastpour/ml-network-intrusion-detection)
-- [Google Drive — Research Reports and Poster](https://drive.google.com/drive/folders/1YDfkr43sYgX4LTNmi909JguqkEnS309J)
-
+Research Portfolio: [Research Reports and Poster](https://drive.google.com/drive/folders/1YDfkr43sYgX4LTNmi909JguqkEnS309J)
 The research portfolio includes:
 
 - Personal Research Summary
