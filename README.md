@@ -84,6 +84,20 @@ Independent student technical reports exploring:
 - Database engine architectures
 - Web3 and blockchain technologies
 
+
+### [Frontend Development Portfolio](https://github.com/Amirgz-83/frontend-development-portfolio)
+
+A collection of five educational front-end development
+projects demonstrating HTML, CSS, JavaScript,
+interactive interfaces, REST API integration, and
+local mock-server development using JSON Server.
+
+These projects complement my academic experience
+in machine learning, cybersecurity, and software
+engineering.
+
+
+
 ## Technical Skills
 
 | Area | Technologies and Concepts |
